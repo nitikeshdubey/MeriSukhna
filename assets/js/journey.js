@@ -10,7 +10,7 @@
    if(index===1 && !form.elements.gurdwara.value) return validatePlace();
    if(index===1 && form.elements.gurdwara.value==='Other' && !form.elements.otherPlace.value.trim()) return validatePlace();
    const problem=familyPreferences.invalid(index);
-   if(problem){const [field,message]=problem;field.setCustomValidity(message);field.reportValidity();field.focus();field.setCustomValidity('');return false;}
+   if(problem){const [field,message]=problem;const section=field.closest('details');if(section)section.open=true;field.setCustomValidity(message);field.reportValidity();field.focus();field.setCustomValidity('');return false;}
    return index!==1 || validatePlace();
  }
  function validatePlace(){let error=document.getElementById('placeError');if(!error){error=document.createElement('p');error.id='placeError';error.className='field-error';error.setAttribute('role','alert');form.elements.gurdwara.after(error);form.elements.gurdwara.setAttribute('aria-describedby','placeError');}error.textContent='';form.elements.gurdwara.removeAttribute('aria-invalid');const place=form.elements.gurdwara;place.required=true;if(!place.value){error.textContent='Choose a Gurudwara Sahib, or select Other and enter its name.';place.setAttribute('aria-invalid','true');place.reportValidity();place.focus();return false;}const other=form.elements.otherPlace;if(place.value==='Other'&&!other.value.trim()){other.required=true;other.setCustomValidity('Please enter the Gurudwara Sahib name and city.');other.reportValidity();other.focus();return false;}return true;}

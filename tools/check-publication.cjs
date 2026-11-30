@@ -26,7 +26,7 @@ async function main() {
   for (const file of files) {
     const route = '/blog/' + file.slice(0, -5);
     assert(urls.includes(origin + route), 'Missing from sitemap: ' + route);
-    assert(hub.includes('href="' + route + '"'), 'Missing from journal: ' + route);
+    assert(hub.includes('href="..' + route + '"'), 'Missing from journal: ' + route);
     const article = await read(route, 'blog/' + file);
     assert(article.includes('rel="canonical" href="' + origin + route + '"'), route + ' canonical');
     assert(!/<meta[^>]+name="(?:robots|googlebot)"[^>]+content="[^"]*noindex/i.test(article), route + ' noindex');
