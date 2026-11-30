@@ -28,7 +28,7 @@ The website remains a static GitHub Pages site. Supabase provides authentication
 - Staff upload JPEG/PNG/WebP/MP4/WebM up to 50 MB and must have permission for the recording. Hidden media can be restored; hiding is not permanent deletion.
 - Customers can accept only issued quotations for requests they own. Unknown shop prices remain pending; a quote cannot be issued until all prices and written payment/cancellation/refund terms are supplied. No payment processing is implemented or implied.
 - Reviews require a completed owned request, publication consent and staff moderation. Withdrawing consent removes public visibility.
-- The inherited country gate is browser-side. It blocks IN/PK/AF/BD and fails closed for unknown country; it is not a hosting-edge firewall. Database ownership and staff permissions are enforced separately by RLS and checked RPCs.
+- There is no country restriction. Database ownership and staff permissions are enforced separately by RLS and checked RPCs.
 - Sessions are kept in the current tab's session storage, not long-lived local storage. Device package drafts expire after 30 days and exclude notes. Signed-in account drafts are private.
 - Country FX lookup failure does not reveal an alternate currency or substitute CAD prices.
 
