@@ -24,10 +24,11 @@
  document.getElementById('clearDevice').onclick=()=>{try{localStorage.removeItem(draftKey);sessionStorage.removeItem('ms-session-draft');message('Saved device package cleared.');}catch{message('Could not clear browser storage.');}};
  document.getElementById('saveAccountDraft').onclick=async()=>{try{if(!MS_API.user)throw new Error('Sign in from My requests first.');const selection=getState();if(selection.notes.length>1200)throw new Error('Shorten the family preferences and notes to 1,200 characters before saving.');await MS_API.rpc('save_draft',{selection});message('Private account draft saved.');}catch(e){message(e.message);}};
  document.getElementById('restoreAccountDraft').onclick=async()=>{try{if(!MS_API.user)throw new Error('Sign in from My requests first.');const drafts=await MS_API.table('ms_drafts','select=selection');if(!drafts.length)throw new Error('No account draft found.');restore(drafts[0].selection);form.dispatchEvent(new Event('change',{bubbles:true}));message('Private account draft restored.');}catch(e){message(e.message);}};
- document.getElementById('saveTrackedRequest').onclick=async function(){if(window.validatePackage&&!window.validatePackage())return;const state=getState();if(!state.place){message('Choose your Gurudwara Sahib first.');return;}this.disabled=true;try{if(!MS_API.configured)throw new Error('Secure accounts are awaiting backend connection. You can still customise a package and contact us on WhatsApp.');if(!MS_API.user){sessionStorage.setItem('ms-pending-request',JSON.stringify(state));location.href='/account';return;}const id=await MS_API.rpc('create_request',{selection:state});sessionStorage.setItem('ms-created-request',id);location.href='/account#'+id;}catch(e){message(e.message);document.getElementById('formStatus').textContent=e.message;}finally{this.disabled=false;}};
+ document.getElementById('saveTrackedRequest').onclick=async function(){if(window.validatePackage&&!window.validatePackage())return;const state=getState();if(!state.place){message('Choose your Gurudwara Sahib first.');return;}this.disabled=true;try{if(!MS_API.configured)throw new Error('Secure accounts are awaiting backend connection. You can still customise a package and contact us on WhatsApp.');if(!MS_API.user){sessionStorage.setItem('ms-pending-request',JSON.stringify(state));location.href='account';return;}const id=await MS_API.rpc('create_request',{selection:state});sessionStorage.setItem('ms-created-request',id);location.href='account#'+id;}catch(e){message(e.message);document.getElementById('formStatus').textContent=e.message;}finally{this.disabled=false;}};
 })();
 
 (() => {
+  const siteRoot = new URL('../../', document.currentScript?.src || location.href);
   const main = document.getElementById('mainContent');
   if (!main) return;
   const toolbar = document.createElement('div');
@@ -49,7 +50,7 @@
     try { localStorage.setItem('ms-large-reading', String(next)); } catch {}
   });
   const glossary = document.createElement('a');
-  glossary.href = '/faq#punjabiGlossary';
+  glossary.href = new URL('faq#punjabiGlossary', siteRoot).href;
   glossary.textContent = 'Punjabi glossary';
   toolbar.append(size, glossary);
   main.prepend(toolbar);
