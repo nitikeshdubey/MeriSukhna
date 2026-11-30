@@ -174,12 +174,8 @@ main th,main td{font-size:15px!important;line-height:1.7}
 html.large-reading{font-size:125%}
 .large-reading main :is(p,li,dd,dt,td,th,label,summary,button,input,textarea,select,.ms-pill,.byline,figcaption),.large-reading footer :is(p,a,small){font-size:max(1rem,19px)!important;line-height:1.65!important;overflow-wrap:anywhere}
 .large-reading main :is(.ms-panel,.journal-card){min-width:0}
-#punjabiGlossary{scroll-margin-top:100px}
-.glossary-terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
-.glossary-terms>div{padding:16px 0;background:#faf6ed}
-.glossary-terms h3{margin:0 0 8px}.glossary-terms p{margin:0 0 8px}.glossary-terms audio{display:block;width:100%;height:36px}
 .place-planning{scroll-margin-top:100px}.place-planning p{line-height:1.7}
-@media print{.reading-tools,#punjabiGlossary audio{display:none!important}}
+@media print{.reading-tools{display:none!important}}
 
 /* Evaluation fixes: owner design rules 1, 8, 12, 13, 18, 19 and calmer motion */
 .eyebrow,.ms-eyebrow,.step-num,.connection-icon,.offer-icon span,.tag{display:none}
