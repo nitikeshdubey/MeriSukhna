@@ -73,7 +73,7 @@ h1,h2,h3,legend{font-weight:600!important;line-height:1.2;text-wrap:balance}
 .ms-footer-inner{max-width:1152px;margin:auto}
 .footer-invitation{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;border-bottom:1px solid #ffffff26;padding:0 0 40px;margin-bottom:38px;position:relative}
 .footer-invitation .eyebrow{color:#edd5a3;font-size:12px;letter-spacing:0}
-.footer-invitation h2{font-size:clamp(28px,3.4vw,44px);color:#faf6ed;line-height:1.18;letter-spacing:-.035em;margin:18px 0}
+.footer-invitation h2{font-size:clamp(28px,3.4vw,44px);color:#faf6ed;line-height:1.18;letter-spacing:0;margin:18px 0}
 .ms-footer .footer-invitation p{font-size:12px;max-width:50ch;color:#d4dfeb}
 .footer-invitation-actions{display:grid;gap:16px;text-align:center}
 .ms-footer .footer-invitation-actions .ms-button{display:inline-flex;align-items:center;gap:14px;font-size:13px;min-height:52px;padding:14px 25px;background:linear-gradient(120deg,#edd5a3,#d6ad63);color:var(--navy);border-radius:32px;text-decoration:none}
@@ -111,8 +111,8 @@ h1,h2,h3,legend{font-weight:600!important;line-height:1.2;text-wrap:balance}
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 .design-home .hero{padding-top:clamp(38px,6vw,88px);padding-bottom:clamp(48px,7vw,100px)}
 .design-home .hero-copy{max-width:570px}.design-home .hero-copy>.eyebrow{letter-spacing:0;font-size:12px}
-.design-home .hero-promise{font-size:clamp(40px,4.6vw,68px);font-weight:600!important;line-height:1.13;letter-spacing:-.04em;min-height:2.35em;margin:20px 0 8px;max-width:560px}
-#heroTypewriter[lang="pa"]{font-family:'Noto Sans Gurmukhi',sans-serif!important;letter-spacing:-.025em}
+.design-home .hero-promise{font-size:clamp(40px,4.6vw,68px);font-weight:600!important;line-height:1.13;letter-spacing:0;min-height:2.35em;margin:20px 0 8px;max-width:560px}
+#heroTypewriter[lang="pa"]{font-family:'Noto Sans Gurmukhi',sans-serif!important;letter-spacing:0}
 .type-caret{display:inline-block;height:.8em;border-right:2px solid #c69a55;margin-left:5px;animation:caretPulse 1s step-end infinite}.type-paused .type-caret{animation:none;opacity:0}
 @keyframes caretPulse{50%{opacity:0}}
 .headline-control{border:0;border-bottom:1px solid #0c274330;background:none;color:#4a6074;font:inherit;font-size:12px;padding:7px 0;cursor:pointer;min-height:32px}
@@ -140,7 +140,7 @@ h1,h2,h3,legend{font-weight:600!important;line-height:1.2;text-wrap:balance}
 
 .design-home .hero .hero-grid{padding-top:0!important;padding-bottom:0!important}
 .design-home .hero{padding-top:clamp(36px,4vw,60px)!important;padding-bottom:clamp(44px,5vw,72px)!important}
-.design-home .hero .hero-copy h1.hero-promise{font-size:clamp(44px,5.3vw,72px)!important;max-width:440px!important;min-height:2.3em;line-height:1.12!important;letter-spacing:-.045em!important;margin-bottom:4px}
+.design-home .hero .hero-copy h1.hero-promise{font-size:clamp(44px,5.3vw,72px)!important;max-width:440px!important;min-height:2.3em;line-height:1.12!important;letter-spacing:0!important;margin-bottom:4px}
 .design-home .hero .hero-copy .hero-subtitle{font-size:clamp(18px,1.6vw,22px)!important;line-height:1.5;max-width:430px}
 @media(max-width:600px){.design-home .hero .hero-copy h1.hero-promise{font-size:clamp(36px,9.5vw,46px)!important;max-width:100%!important;min-height:2.4em}.design-home .hero .hero-grid{gap:36px!important}}
 
