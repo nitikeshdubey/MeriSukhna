@@ -28,32 +28,8 @@
 })();
 
 (() => {
-  const siteRoot = new URL('../../', document.currentScript?.src || location.href);
   const main = document.getElementById('mainContent');
   if (!main) return;
-  const toolbar = document.createElement('div');
-  toolbar.className = 'reading-tools';
-  toolbar.setAttribute('aria-label', 'Reading options');
-  const size = document.createElement('button');
-  size.type = 'button';
-  size.textContent = 'Large text';
-  const apply = enabled => {
-    document.documentElement.classList.toggle('large-reading', enabled);
-    size.setAttribute('aria-pressed', String(enabled));
-  };
-  let enabled = false;
-  try { enabled = localStorage.getItem('ms-large-reading') === 'true'; } catch {}
-  apply(enabled);
-  size.addEventListener('click', () => {
-    const next = size.getAttribute('aria-pressed') !== 'true';
-    apply(next);
-    try { localStorage.setItem('ms-large-reading', String(next)); } catch {}
-  });
-  const glossary = document.createElement('a');
-  glossary.href = new URL('faq#punjabiGlossary', siteRoot).href;
-  glossary.textContent = 'Punjabi glossary';
-  toolbar.append(size, glossary);
-  main.prepend(toolbar);
   document.querySelectorAll('#punjabiGlossary audio').forEach(player => {
     player.addEventListener('play', () => {
       document.querySelectorAll('#punjabiGlossary audio').forEach(other => {
