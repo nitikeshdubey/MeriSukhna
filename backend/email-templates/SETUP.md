@@ -1,6 +1,6 @@
 # Hostinger email activation
 Public contact: contact@merisukhna.com. WhatsApp: +917717534949.
-The approved staff account remains nitikeshdubey@gmail.com.
+The approved staff account is the owner's address (kept out of this public repository).
 
 ## Account verification
 In Supabase Authentication > Emails > SMTP Settings, enable custom SMTP:

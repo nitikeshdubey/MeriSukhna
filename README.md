@@ -6,7 +6,7 @@
 - assets/css/: page styles (Poppins only)
 - assets/css/lovable-design.css: shared Lovable-style visual system, hero photo stack, timeline and card layouts
 - gurudwaras.html / faq.html / reviews.html: searchable location guide, service answers and moderated customer stories
-- account.html / admin.html: customer accounts and restricted staff workspace
+- account.html / ludhiana-developer.html: customer accounts (not linked publicly) and the unlisted staff login at /ludhiana-developer
 - assets/js/: homepage interactions, customiser, regional pricing, Roman Punjabi translations, drafts and Supabase integration
 - backend/: installed SQL migrations, privacy tests and operational setup notes
 - partials/: shared navigation/footer source templates

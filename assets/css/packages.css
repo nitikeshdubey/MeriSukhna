@@ -1,0 +1,32 @@
+/* Homepage packages. Follows docs/DESIGN-RULES.md: solid colours, no borders, no pills, no gradients. */
+#packages.pk-section{background:#faf6ed;padding:80px 0 64px}
+#packages .pk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch;margin-top:40px}
+#packages .pk{display:flex;flex-direction:column;padding:36px 30px 32px;border-radius:6px;background:#fff;color:#0c2743;box-shadow:none;border:0}
+#packages .pk-plus{background:#f1e6cf}
+#packages .pk-complete{background:#0c2743;color:#fff}
+#packages .pk h3{margin:0;font-size:30px;line-height:1.2;font-weight:700;color:inherit}
+#packages .pk-lead{margin:8px 0 0;font-size:17px;line-height:1.5;font-weight:500;color:inherit}
+#packages .pk-note{margin:12px 0 0;font-size:14px;font-weight:600;color:#8a6428}
+#packages .pk-intro{margin:28px 0 0;font-size:15px;font-weight:600;color:inherit}
+#packages .pk-basic .pk-list{margin-top:28px}
+#packages .pk-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:14px}
+#packages .pk-list li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5}
+#packages .pk-tick{flex:none;margin-top:4px;color:#8a6428}
+#packages .pk-complete .pk-tick{color:#e6cda4}
+#packages .pk-time{margin:28px 0 0;padding-top:0;font-size:15px;color:#405d75}
+#packages .pk-complete .pk-time{color:#c9d5e0}
+#packages .pk-actions{margin-top:auto;padding-top:28px;display:grid;gap:14px}
+#packages .pk-quote{display:flex;align-items:center;justify-content:center;min-height:52px;padding:14px 20px;border-radius:6px;background:#0c2743;color:#fff;font-size:16px;font-weight:600;text-decoration:none;text-align:center}
+#packages .pk-quote:hover{background:#21496e}
+#packages .pk-complete .pk-quote{background:#e6cda4;color:#0c2743}
+#packages .pk-complete .pk-quote:hover{background:#f1e6cf}
+#packages .pk-custom{justify-self:center;font-size:15px;font-weight:500;color:inherit;text-decoration:underline;text-underline-offset:4px}
+#packages .pk-quote:focus-visible,#packages .pk-custom:focus-visible{outline:3px solid #d6ad63;outline-offset:3px}
+#packages .pk-footnote{max-width:760px;margin:32px auto 0;font-size:15px;line-height:1.7;color:#405d75;text-align:center}
+@media (max-width:900px){
+  #packages.pk-section{padding:56px 0 48px}
+  #packages .pk-grid{grid-template-columns:1fr;gap:16px;margin-top:28px}
+  #packages .pk{padding:28px 22px}
+  #packages .pk h3{font-size:26px}
+  #packages .pk-footnote{text-align:left}
+}
