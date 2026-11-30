@@ -1,7 +1,7 @@
 # Clean URLs and SEO maintenance
 Primary host: https://merisukhna.com
 Public paths: /, /customize, /gurudwaras, /faq, /reviews, /blog/, /blog/article-slug.
-Private utilities: /account and /admin have noindex metadata and headers.
+Private utilities: /account and /ludhiana-developer have noindex metadata and headers.
 Physical HTML files remain in the source. Hostinger .htaccess serves them behind clean paths and redirects direct legacy .html requests.
 Keep THE_REQUEST guards: internal rewrites must not redirect back to themselves.
 Keep the 404 file exclusion: error-document subrequests must not become redirects to a successful page.

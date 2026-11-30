@@ -14,8 +14,8 @@ The website remains a static GitHub Pages site. Supabase provides authentication
 
 ## Owner setup
 
-- Email verification remains enabled. The approved first staff account is `nitikeshdubey@gmail.com`; its verified website account was assigned the staff role with the owner's explicit approval. No password is stored in this repository.
-- Staff sign in at `admin.html`. Customers sign in at `account.html`. Supabase dashboard credentials and website customer credentials are separate.
+- Email verification remains enabled. The first staff account is the owner's address (kept out of this public repository); its verified website account was assigned the staff role with the owner's explicit approval. No password is stored in this repository.
+- Staff sign in at `ludhiana-developer.html (open merisukhna.com/ludhiana-developer; not linked anywhere on the site)`. Customers sign in at `account.html`. Supabase dashboard credentials and website customer credentials are separate.
 - The authentication Site URL is `https://nitikeshdubey.github.io/MeriSukhna/account.html`.
 - Configure your own SMTP provider in Supabase Authentication → Emails → SMTP Settings for reliable public confirmation email delivery. Enter SMTP credentials in Supabase, not this repository or chat. Confirm delivery to a non-team address before promoting public signup.
 - To add staff, first obtain the owner's approval for the exact email, require a confirmed website account, then insert its user UUID into `ms_private.staff` from the trusted SQL editor. Never expose role assignment through the public client or editable user metadata.

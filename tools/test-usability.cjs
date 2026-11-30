@@ -19,7 +19,7 @@ const root=path.resolve(__dirname,'..');
  vm.runInNewContext(cardCode,cardCtx);cardCtx.requestCard({id:'test',status:'received'});
  toggle();await pending;toggle();await pending;toggle();await pending;assert.equal(attempts,2,'Retry once after failure; keep successful result cached');
  const shared=fs.readFileSync(root+'/assets/js/shared.js','utf8'),cleared=[];
- const clear=shared.slice(shared.indexOf("document.getElementById('clearDevice').onclick="),shared.indexOf("document.getElementById('saveAccountDraft').onclick="));
+ const clear=shared.slice(shared.indexOf("document.getElementById('clearDevice').onclick="),shared.indexOf("(document.getElementById('saveAccountDraft')||{}).onclick="));
  const button={};vm.runInNewContext(clear,{document:{getElementById:()=>button},draftKey:'device',localStorage:{removeItem:k=>cleared.push(k)},sessionStorage:{removeItem:k=>cleared.push(k)},message(){}});
  button.onclick();assert.deepEqual(cleared,['device','ms-session-draft']);
  console.log('PASS: package date/notes validation, invalid place routing, disabled date, network retry and both draft stores cleared.');
