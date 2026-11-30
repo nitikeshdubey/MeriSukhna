@@ -29,7 +29,7 @@
     const heading = document.createElement('p'); heading.className = 'region-gate-title'; heading.textContent = title;
     const text = document.createElement('p'); text.textContent = message;
     gate.append(heading, text); ownerForm(gate);
-    if (retry) { const button = document.createElement('button'); button.textContent = 'Try again'; button.onclick = () => location.reload(); gate.append(button); }
+    if (retry) { const button = document.createElement('button'); button.textContent = 'Try again'; button.onclick = () => location.reload(); gate.append(button); const wa = document.createElement('a'); wa.href = 'https://wa.me/917717534949?text=' + encodeURIComponent('Sat Sri Akal Ji, I could not load the Meri Sukhna website and would like help.'); wa.textContent = 'Ask on WhatsApp instead'; wa.style.cssText = 'display:inline-block;margin-top:12px;color:#0c2743'; gate.append(wa); }
   }
   async function json(url) {
     const response = await fetch(url, { signal: AbortSignal.timeout(10000), credentials: 'omit', referrerPolicy: 'no-referrer' });
