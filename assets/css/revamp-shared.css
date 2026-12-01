@@ -3,12 +3,17 @@ body { font-family:Poppins,Arial,sans-serif; background:var(--paper); color:var(
 body:not(.revamp-home) { background:var(--paper)!important; }
 h1,h2,h3 { letter-spacing:normal; }
 
-/* Use the same clean navigation surface on every page. */
-body .ms-header,body .ms-nav { background:#fff!important; }
-body.revamp-home .ms-header { border:0!important; }
-body:not(.revamp-home) .ms-header { top:10px; width:min(1320px,calc(100% - 40px)); margin:10px auto 0; border:0!important; border-radius:22px!important; box-shadow:0 8px 28px #0c27431a; }
-body:not(.revamp-home) .ms-nav { max-width:1320px!important; min-height:76px!important; padding:10px 24px!important; gap:24px; }
-body:not(.revamp-home) .ms-cta { background:var(--navy)!important; color:#fff!important; border:0; border-radius:14px!important; }
+/* One navigation shape and palette for every page and menu state. */
+body .ms-header { top:10px!important; width:min(1280px,calc(100% - 40px))!important; max-width:none!important; margin:10px auto 0!important; background:#fff!important; border:0!important; border-radius:24px!important; box-shadow:0 8px 28px #0c27431a!important; }
+body .ms-nav { max-width:none!important; min-height:76px!important; padding:10px 24px!important; gap:24px!important; background:#fff!important; border-radius:24px!important; }
+body .ms-header .ms-cta { background:var(--navy)!important; color:#fff!important; border:0!important; border-radius:14px!important; min-height:44px!important; }
+body .ms-header .ms-links a[aria-current=page] { color:var(--blue)!important; }
+body .ms-header .ms-resources ul { top:calc(100% + 6px); left:-10px; background:#fff!important; border:0!important; border-radius:14px!important; box-shadow:0 16px 36px #0c274326!important; padding:8px!important; }
+body .ms-header .ms-resources ul a { min-height:44px; padding:10px 12px; color:var(--navy)!important; font-size:14px!important; }
+body .ms-header .ms-resources ul a:hover,body .ms-header .ms-resources ul a:focus-visible { background:var(--ice)!important; }
+body .ms-mobile { background:#fff!important; border:0!important; border-radius:0 0 18px 18px!important; box-shadow:0 16px 30px #0c274318; }
+body .ms-mobile a[aria-current=page]:not(.ms-cta) { color:var(--blue)!important; }
+body .ms-mobile a:hover,body .ms-mobile a:focus-visible { background:var(--ice)!important; }
 body:not(.revamp-home) .ms-button.gold,body:not(.revamp-home) .btn-primary { background:var(--blue)!important; color:#fff!important; border:0; border-radius:14px!important; }
 body:not(.revamp-home) .ms-links a:hover { color:var(--blue); }
 
@@ -38,6 +43,23 @@ body .ms-faq p { font-size:16px; line-height:1.7; margin:14px 0 0; }
 body:not(.revamp-home) .ms-guide,body:not(.revamp-home) .ardaas-panel,body:not(.revamp-home) .journal-feature,body:not(.revamp-home) .journal-card { background:#fff!important; border:0!important; border-radius:22px!important; box-shadow:none!important; }
 body:not(.revamp-home) .ardaas-form { margin-top:56px; margin-bottom:88px; }
 body:not(.revamp-home) .ardaas-panel { padding:clamp(22px,3vw,36px); margin-bottom:22px; }
+body:not(.revamp-home) .ardaas-form > h1 { max-width:880px; font-size:clamp(2.4rem,5vw,4rem)!important; font-weight:700!important; }
+body:not(.revamp-home) .ardaas-form > p:not(.offer-note) { max-width:720px; margin:16px 0 28px; font-size:clamp(1rem,1.3vw,1.125rem); }
+body:not(.revamp-home) .ardaas-form .offer-note { background:var(--ice)!important; color:var(--navy); border-radius:18px!important; padding:20px 24px!important; margin:0 0 28px!important; font-size:15px; }
+body:not(.revamp-home) .ardaas-grid { gap:24px; }
+body:not(.revamp-home) .ardaas-panel h2 { font-size:clamp(1.35rem,2vw,1.65rem); margin-bottom:18px; }
+body:not(.revamp-home) .ardaas-form input[type=text],body:not(.revamp-home) .ardaas-form select,body:not(.revamp-home) .ardaas-form textarea { background:#fff; border:1px solid #b7cad9; border-radius:12px; padding:14px 16px; min-height:52px; color:var(--navy); }
+body:not(.revamp-home) .ardaas-form textarea { min-height:120px; }
+body:not(.revamp-home) .ardaas-form input[type=checkbox] { accent-color:var(--blue); }
+body:not(.revamp-home) .ardaas-form .check-label { gap:10px; min-height:44px; }
+body:not(.revamp-home) .ardaas-summary { position:sticky; top:100px; background:var(--navy)!important; color:#fff; border-radius:22px!important; padding:clamp(24px,3vw,36px); }
+body:not(.revamp-home) .ardaas-summary .fine { opacity:1; color:#d2e3ef!important; font-size:14px; }
+body:not(.revamp-home) .ardaas-summary .summary-line { border:0!important; padding:12px 0!important; }
+body:not(.revamp-home) .ardaas-summary [data-service-fee] { color:#fff; font-size:clamp(2rem,3vw,2.5rem); }
+body:not(.revamp-home) .ardaas-form .primary-action { background:var(--blue)!important; color:#fff!important; border-radius:14px!important; min-height:52px; }
+body:not(.revamp-home) .ardaas-form .secondary-action { background:var(--ice); color:var(--navy); border:0; border-radius:12px; min-height:44px; }
+body:not(.revamp-home) .ardaas-form .quote-review { background:#fff; border-radius:22px; }
+body:not(.revamp-home) .ardaas-form .fine { font-size:14px; }
 body:not(.revamp-home) .journal-intro { padding:56px 0 38px!important; }
 body:not(.revamp-home) .journal-feature { gap:32px; padding:24px!important; margin-bottom:76px!important; }
 body:not(.revamp-home) .journal-feature-image img,body:not(.revamp-home) .journal-card img { border-radius:16px; }
@@ -94,9 +116,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 @media(max-width:760px) {
   body.revamp-home .ms-footer { margin-top:40px!important; }
+  body .ms-header { top:8px!important; width:calc(100% - 24px)!important; margin:8px auto 0!important; border-radius:18px!important; }
+  body .ms-nav { min-height:64px!important; padding:8px 14px!important; border-radius:18px!important; }
   body:not(.revamp-home) .ardaas-grid { display:flex; flex-direction:column; }
   body:not(.revamp-home) .ardaas-grid > form { order:0; width:100%; }
   body:not(.revamp-home) .ardaas-grid > .ardaas-summary { order:1; width:100%; margin-top:8px; }
+  body:not(.revamp-home) .ardaas-summary { position:static; }
   body:not(.revamp-home) .journal-hub .journal-intro { padding-top:40px!important; padding-bottom:28px!important; }
   body:not(.revamp-home) .journal-hub .journal-feature img { height:220px; aspect-ratio:auto; object-fit:cover; }
   body:not(.revamp-home) .journal-article .journal-heading h1 { font-size:clamp(2rem,8vw,2.7rem)!important; line-height:1.15; }
@@ -104,8 +129,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   body:not(.revamp-home) .journal-article .journal-photo img { max-height:270px; aspect-ratio:16/10; object-fit:cover; }
   body:not(.revamp-home) .home-service .section-intro { display:block; margin-bottom:26px; }
   body:not(.revamp-home) .home-service .section-intro p { max-width:650px; margin-top:18px; }
-  body:not(.revamp-home) .ms-header { top:8px; width:calc(100% - 24px); margin-top:8px; border-radius:18px!important; }
-  body:not(.revamp-home) .ms-nav { min-height:64px!important; padding:8px 14px!important; }
   body:not(.revamp-home) .ms-main,body:not(.revamp-home) .ardaas-form,body:not(.revamp-home) .home-service,body:not(.revamp-home) .journal-hub,body:not(.revamp-home) .journal-article { width:calc(100% - 32px); }
   body:not(.revamp-home) .ms-main { padding-top:44px; padding-bottom:72px; }
   body:not(.revamp-home) main h1 { font-size:clamp(2.1rem,9vw,3.4rem); }
