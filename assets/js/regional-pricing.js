@@ -1,5 +1,4 @@
 /* Display estimates in the visitor's currency. CAD and INR are source amounts. */
-document.documentElement.classList.add('region-allowed');
 window.packagePriceText = () => 'Confirm on WhatsApp';
 (() => {
   const countryCurrencies = {CA:'CAD',IN:'INR',US:'USD',GB:'GBP',AU:'AUD',NZ:'NZD',DE:'EUR',FR:'EUR',IE:'EUR',IT:'EUR',ES:'EUR',NL:'EUR',AE:'AED',SG:'SGD',MY:'MYR',PK:'PKR',SA:'SAR',QA:'QAR'};
