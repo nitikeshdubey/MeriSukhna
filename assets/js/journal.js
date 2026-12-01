@@ -16,7 +16,7 @@ if(preview&&typeof preview.showModal==='function'){
     const rect=media.getBoundingClientRect(),x=event.clientX-rect.left-rect.width/2,y=event.clientY-rect.top-rect.height/2;
     return Math.abs(x/rect.width)>Math.abs(y/rect.height)?(x<0?'left':'right'):(y<0?'top':'bottom');
    };
-   media.addEventListener('pointerenter',event=>{if(event.pointerType==='touch')return;media.dataset.direction=direction(event);media.classList.add('is-hovered');});
+   media.addEventListener('pointerenter',event=>{if(event.pointerType==='touch')return;media.dataset.direction=direction(event);getComputedStyle(media,'::after').transform;media.classList.add('is-hovered');});
    media.addEventListener('pointerleave',event=>{media.dataset.direction=direction(event);media.classList.remove('is-hovered');});
   }
   link.addEventListener('click',event=>{
