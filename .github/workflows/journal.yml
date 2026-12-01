@@ -14,5 +14,6 @@ jobs:
         with:
           node-version: 22
       - run: node tools/check-publication.cjs
+      - run: python3 tools/audit-static.py
       - if: github.event_name == 'workflow_dispatch'
         run: node tools/check-publication.cjs --live
