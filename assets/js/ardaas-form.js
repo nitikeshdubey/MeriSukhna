@@ -85,7 +85,7 @@
       $('donation').checked ? `Donation / seva for ${$('donationType').value}: ${money.format(Number($('donationAmount').value))}` : '',
       $('home').checked ? 'Please quote the full at-home arrangement: list setup, materials and collection as the arrangement base, then its separate 50% charge. Show the Paath base and 10% fee separately; do not add a fee to another fee.' : '',
       $('notes').value.trim() ? `Ardaas request / preferred date: ${$('notes').value.trim()}` : '',
-      `Please confirm availability, an itemised final quote and one complimentary Rumala Sahib on my first seva (worth up to ${money.fromINR(5000)==null?'INR 5,000':money.format(money.fromINR(5000))}). This is an included item, not a bill deduction.`
+      `Please confirm availability, an itemised final quote and one complimentary Rumala Sahib on my first seva (worth up to ${money.fromINR(5000)==null?'INR 5,000':money.format(money.price99(money.fromINR(5000)))}). This is an included item, not a bill deduction.`
     ];
     const message=lines.filter(Boolean).join('\n');$('quoteMessage').textContent=message;$('openWhatsapp').href='https://wa.me/917717534949?text='+encodeURIComponent(message);$('quoteReview').hidden=false;$('quoteReviewTitle').focus();
   });
