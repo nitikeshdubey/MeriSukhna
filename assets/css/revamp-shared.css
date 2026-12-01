@@ -69,6 +69,10 @@ body .ms-footer p,body .ms-footer a { font-size:15px; line-height:1.7; }
 body .ms-footer p + p { margin-top:14px; }
 body .ms-footer a { overflow-wrap:anywhere; }
 body .ms-footer-logo { display:block; width:min(220px,100%); height:auto; object-fit:contain; margin-bottom:22px; }
+body .ms-footer-social { display:flex; align-items:center; gap:12px; margin-top:20px; }
+body .ms-footer-social a { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; color:#fff; }
+body .ms-footer-social a:hover { color:var(--sky); }
+body .ms-footer-social svg { width:24px; height:24px; flex:none; }
 body .ms-footer small { display:block; margin-top:48px; font-size:13px; }
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #ffbb4c; outline-offset:3px; }
 
