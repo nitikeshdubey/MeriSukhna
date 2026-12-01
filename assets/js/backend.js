@@ -7,7 +7,7 @@
  const configured=/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.url||'')&&/^(sb_publishable_|eyJ)/.test(config.publishableKey||'');
  try{session=JSON.parse(sessionStorage.getItem(key));}catch{}
  if(recovery){session={access_token:callback.get('access_token'),refresh_token:callback.get('refresh_token'),expires_at:Date.now()/1000+Number(callback.get('expires_in')||3600)};}
- function remember(value){session=value;try{value?sessionStorage.setItem(key,JSON.stringify(value)):sessionStorage.removeItem(key);}catch{}}
+ function remember(value){const previous=session?.user?.id;session=value;if(previous!==value?.user?.id)document.dispatchEvent(new Event('ms-session-changed'));try{value?sessionStorage.setItem(key,JSON.stringify(value)):sessionStorage.removeItem(key);}catch{}}
  async function request(path,{method='GET',body,auth=true,headers={}}={}){
   if(!configured)throw new Error('Secure accounts are awaiting backend connection. You can still customise a package and contact us on WhatsApp.');
   if(auth&&session&&session.expires_at<Date.now()/1000+60){if(!refreshing)refreshing=refresh().finally(()=>refreshing=null);await refreshing;}
