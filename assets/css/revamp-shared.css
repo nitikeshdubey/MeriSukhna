@@ -1,1 +1,86 @@
-:root{--green:#0c2743;--green-2:#0c2743;--cream:#f7f8fa;--cream-2:#eaf6ff;--gold:#f4c879;--gold-light:#f4c879;--sage:#eaf6ff;--muted:#425a70;--text:#0c2743;--brand-gradient:#0c2743;--gold-gradient:#0479e6}body{font-family:Poppins,Arial,sans-serif;background:#f7f8fa;color:#0c2743}h1,h2,h3{letter-spacing:normal}.ms-header{background:#f7f8fa}.ms-nav{background:#fff;border-radius:24px;box-shadow:0 5px 25px #0c27431b}.ms-cta,.ms-button.gold,.btn-primary{background:#0479e6;color:white}.ms-footer{background:#081e34;color:#d2e3ef}.ms-footer h2,.ms-footer strong{color:white}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffbb4c;outline-offset:3px}@media(max-width:760px){.ms-nav{border-radius:20px}main h1{font-size:clamp(2.3rem,10vw,4rem)}}
+:root { --navy:#0c2743; --blue:#0479e6; --sky:#36b9f5; --ice:#eaf6ff; --paper:#f7f8fa; --green:#0c2743; --green-2:#0c2743; --cream:#f7f8fa; --cream-2:#eaf6ff; --gold:#f4c879; --gold-light:#f4c879; --sage:#eaf6ff; --muted:#425a70; --text:#0c2743; --brand-gradient:#0c2743; --gold-gradient:#0479e6; }
+body { font-family:Poppins,Arial,sans-serif; background:var(--paper); color:var(--navy); }
+body:not(.revamp-home) { background:var(--paper)!important; }
+h1,h2,h3 { letter-spacing:normal; }
+
+/* The homepage uses its own navigation. */
+body:not(.revamp-home) .ms-header { top:10px; width:min(1320px,calc(100% - 40px)); margin:10px auto 0; background:#fff!important; border:0!important; border-radius:22px!important; box-shadow:0 8px 28px #0c27431a; }
+body:not(.revamp-home) .ms-nav { max-width:1320px!important; min-height:76px!important; padding:10px 24px!important; gap:24px; }
+body:not(.revamp-home) .ms-cta,body:not(.revamp-home) .ms-button.gold,body:not(.revamp-home) .btn-primary { background:var(--blue)!important; color:#fff!important; border:0; border-radius:14px!important; }
+body:not(.revamp-home) .ms-links a:hover { color:var(--blue); }
+
+/* Consistent gutters and vertical space across the secondary pages. */
+body:not(.revamp-home) main { min-width:0; }
+body:not(.revamp-home) .ms-main,body:not(.revamp-home) .ardaas-form,body:not(.revamp-home) .home-service,body:not(.revamp-home) .journal-hub,body:not(.revamp-home) .journal-article { width:min(1200px,calc(100% - 48px)); margin-left:auto; margin-right:auto; padding-left:0; padding-right:0; }
+body:not(.revamp-home) .ms-main { min-height:0; padding-top:clamp(48px,6vw,80px); padding-bottom:clamp(72px,8vw,112px); }
+body:not(.revamp-home) main h1 { color:var(--navy); font-size:clamp(2.35rem,5vw,4.25rem); line-height:1.12; }
+body:not(.revamp-home) main h2 { color:var(--navy); line-height:1.2; }
+body:not(.revamp-home) main p { line-height:1.7; }
+body:not(.revamp-home) .ms-intro { max-width:720px; margin:16px 0 32px; font-size:clamp(1rem,1.3vw,1.125rem); }
+body:not(.revamp-home) .ms-panel { border:0!important; background:#fff; border-radius:22px; padding:clamp(20px,3vw,36px); margin-bottom:24px; }
+body:not(.revamp-home) .ms-grid { gap:24px; }
+body:not(.revamp-home) input,body:not(.revamp-home) select,body:not(.revamp-home) textarea { max-width:100%; }
+
+/* FAQ answers are readable and each question has its own breathing room. */
+body .ms-faq label { display:block; font-size:16px; font-weight:600; margin-bottom:10px; }
+body .ms-faq .faq-search { display:block; width:100%; max-width:100%; margin:0 0 28px; border-radius:12px; }
+body .ms-faq details { background:var(--ice); border:0!important; border-radius:14px; padding:18px 22px; margin:0 0 10px; }
+body .ms-faq summary { font-size:16px; line-height:1.55; list-style:none; cursor:pointer; }
+body .ms-faq summary::-webkit-details-marker { display:none; }
+body .ms-faq summary::after { content:'+'; float:right; margin-left:16px; color:var(--blue); font-size:22px; line-height:1; }
+body .ms-faq details[open] summary::after { content:'−'; }
+body .ms-faq p { font-size:16px; line-height:1.7; margin:14px 0 0; }
+
+/* Bring the guide, request form and journal into the same blue theme. */
+body:not(.revamp-home) .ms-guide,body:not(.revamp-home) .ardaas-panel,body:not(.revamp-home) .journal-feature,body:not(.revamp-home) .journal-card { background:#fff!important; border:0!important; border-radius:22px!important; box-shadow:none!important; }
+body:not(.revamp-home) .ardaas-form { margin-top:56px; margin-bottom:88px; }
+body:not(.revamp-home) .ardaas-panel { padding:clamp(22px,3vw,36px); margin-bottom:22px; }
+body:not(.revamp-home) .journal-intro { padding:56px 0 38px!important; }
+body:not(.revamp-home) .journal-feature { gap:32px; padding:24px!important; margin-bottom:76px!important; }
+body:not(.revamp-home) .journal-feature-image img,body:not(.revamp-home) .journal-card img { border-radius:16px; }
+body:not(.revamp-home) .journal-grid { gap:24px; }
+body:not(.revamp-home) .journal-card { overflow:hidden; }
+body:not(.revamp-home) .journal-card-copy { padding:24px; }
+body:not(.revamp-home) .journal-article { padding-bottom:90px; }
+body:not(.revamp-home) .journal-article section { scroll-margin-top:120px; }
+body:not(.revamp-home) .ms-guide .ms-button,body:not(.revamp-home) .home-service .ms-button,body:not(.revamp-home) .journal-hub .btn { background:var(--blue)!important; color:#fff!important; border:0!important; border-radius:14px!important; }
+
+/* Shared footer and invitation, which the older stylesheet hid. */
+body .ms-footer { background:#081e34!important; color:#d2e3ef!important; border:0!important; border-radius:0!important; padding:64px 24px 30px!important; }
+body .ms-footer-inner { width:min(1200px,100%); max-width:none; padding:0; margin:auto; }
+body .ms-footer .footer-invitation { display:grid!important; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:32px; margin:0 0 52px; padding:0 0 48px; border:0; }
+body .ms-footer .footer-invitation h2 { color:#fff; font-size:clamp(2rem,3.4vw,3.25rem); line-height:1.15; }
+body .ms-footer .footer-invitation p { font-size:16px; line-height:1.6; margin-top:16px; }
+body .ms-footer .footer-invitation-actions { display:grid; gap:14px; justify-items:start; }
+body .ms-footer .footer-invitation-actions .ms-button { background:var(--blue)!important; color:#fff!important; border-radius:14px!important; padding:14px 20px; }
+body .ms-footer-grid { gap:clamp(28px,5vw,60px)!important; }
+body .ms-footer-grid > div { min-width:0; }
+body .ms-footer h2,body .ms-footer strong { color:#fff; }
+body .ms-footer strong { display:block; margin-bottom:18px; font-size:17px; }
+body .ms-footer p,body .ms-footer a { font-size:15px; line-height:1.7; }
+body .ms-footer p + p { margin-top:14px; }
+body .ms-footer a { overflow-wrap:anywhere; }
+body .ms-footer-logo { display:block; width:min(220px,100%); height:auto; object-fit:contain; margin-bottom:22px; }
+body .ms-footer small { display:block; margin-top:48px; font-size:13px; }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #ffbb4c; outline-offset:3px; }
+
+@media(max-width:760px) {
+  body:not(.revamp-home) .ms-header { top:8px; width:calc(100% - 24px); margin-top:8px; border-radius:18px!important; }
+  body:not(.revamp-home) .ms-nav { min-height:64px!important; padding:8px 14px!important; }
+  body:not(.revamp-home) .ms-main,body:not(.revamp-home) .ardaas-form,body:not(.revamp-home) .home-service,body:not(.revamp-home) .journal-hub,body:not(.revamp-home) .journal-article { width:calc(100% - 32px); }
+  body:not(.revamp-home) .ms-main { padding-top:44px; padding-bottom:72px; }
+  body:not(.revamp-home) main h1 { font-size:clamp(2.1rem,9vw,3.4rem); }
+  body .ms-faq details { padding:16px; }
+  body .ms-faq summary,body .ms-faq p { font-size:15px; }
+  body:not(.revamp-home) .journal-feature { grid-template-columns:1fr; padding:16px!important; }
+  body .ms-footer { padding:48px 20px 28px!important; }
+  body .ms-footer .footer-invitation { grid-template-columns:1fr; gap:24px; margin-bottom:40px; padding-bottom:0; }
+  body .ms-footer-grid { grid-template-columns:1fr 1fr; gap:32px 24px!important; }
+  body .ms-footer-grid > div:first-child { grid-column:1/-1; }
+  body .ms-footer small { margin-top:36px; }
+}
+@media(max-width:480px) {
+  body .ms-footer-grid { grid-template-columns:1fr; }
+  body .ms-footer-grid > div:first-child { grid-column:auto; }
+  body:not(.revamp-home) .ms-panel { padding:18px; }
+}
