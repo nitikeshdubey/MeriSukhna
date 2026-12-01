@@ -1,0 +1,30 @@
+.trust-strip{background:#f7f4ed;color:#112d3b;width:100%;padding:15px 24px;text-align:center;font:600 15px/1.5 Poppins,sans-serif}
+.trust-strip img{display:inline-block;vertical-align:middle;max-width:260px;max-height:76px;margin-right:18px}
+.trust-strip span{vertical-align:middle}
+.ardaas-section{padding:78px 24px;background:#f7f4ed;color:#183340}
+.ardaas-section .container{max-width:1050px;margin:auto}
+.ardaas-section h2{font-size:clamp(30px,4vw,48px);line-height:1.15;margin:0 0 16px}
+.ardaas-section p{max-width:780px;line-height:1.7}
+.ardaas-section .btn{margin-top:24px}
+.ardaas-fee{font-weight:700;font-size:22px;color:#183340}
+.ardaas-form{max-width:1100px;margin:48px auto 80px;padding:0 24px;color:#183340}
+.ardaas-form h1{font-size:clamp(32px,5vw,56px);line-height:1.15;margin:0 0 14px}
+.ardaas-form h2{font-size:25px;margin:0 0 18px}
+.ardaas-form p{line-height:1.65}
+.ardaas-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,.8fr);gap:34px;align-items:start}
+.ardaas-panel,.ardaas-summary{background:#f7f4ed;padding:28px;margin:24px 0}
+.ardaas-summary{position:sticky;top:24px}
+.ardaas-form label{display:block;font-weight:600;margin:16px 0 7px}
+.ardaas-form input[type=text],.ardaas-form select,.ardaas-form textarea{width:100%;max-width:100%;padding:13px 14px;background:#fff;border:1px solid #aab6b9;color:#183340;font:inherit;border-radius:0}
+.ardaas-form input[type=checkbox]{width:20px;height:20px;vertical-align:middle;margin-right:8px}
+.ardaas-form .check-label{display:flex;align-items:center;gap:4px}
+.ardaas-form .conditional{margin:12px 0 20px;padding-left:24px}
+.ardaas-form .amount-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end}
+.ardaas-form .amount-row output{min-width:85px;text-align:right;padding-bottom:13px;font-weight:600}
+.ardaas-form .fine{font-size:13px;color:#50636a}
+.ardaas-form .primary-action{background:#173b4d;color:white;border:0;padding:16px 24px;font:600 16px Poppins,sans-serif;cursor:pointer;width:100%}
+.ardaas-form .primary-action:hover,.ardaas-form .primary-action:focus-visible{background:#285c70}
+.ardaas-form .offer-note{background:#e9e0c8;padding:14px 18px;font-weight:600}
+.ardaas-form .summary-line{border-bottom:1px solid #cbd3d1;padding:12px 0}
+.ardaas-form .summary-line strong{display:block}
+@media(max-width:760px){.ardaas-grid{grid-template-columns:1fr}.ardaas-summary{position:static;grid-row:1;margin-bottom:0}.ardaas-panel,.ardaas-summary{padding:20px}.trust-strip img{display:block;margin:0 auto 8px}}
