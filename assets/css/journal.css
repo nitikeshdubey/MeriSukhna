@@ -2,7 +2,7 @@
 /* Blog card previews retain the existing grid and work as plain links without JavaScript. */
 .journal-card-media{position:relative;overflow:hidden;aspect-ratio:4/3}
 .journal-card-media img,.journal-card-media .journal-text-cover{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
-.journal-card-media::after{content:'Preview story ↗';position:absolute;inset:0;display:grid;place-items:center;background:#0c2743;color:#fff;font-weight:600;font-size:1rem;transform:translateY(101%);transition:transform .28s ease;pointer-events:none}
+.journal-card-media::after{content:'Preview story ↗';position:absolute;inset:0;display:grid;place-items:center;background:#0c2743b8;color:#fff;font-weight:600;font-size:1rem;transform:translateY(101%);transition:transform .28s ease;pointer-events:none}
 .journal-card-media[data-direction=top]::after{transform:translateY(-101%)}
 .journal-card-media[data-direction=left]::after{transform:translateX(-101%)}
 .journal-card-media[data-direction=right]::after{transform:translateX(101%)}
