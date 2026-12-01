@@ -13,17 +13,18 @@
     // Native dialog supplies modal focus management and Escape dismissal.
     const welcomeDialog = document.getElementById('welcomeDialog');
     const quickHelp = document.getElementById('quickHelp');
-    let welcomeTimer;
-    function rememberWelcome(){clearTimeout(welcomeTimer);try{sessionStorage.setItem('meriSukhnaWelcomeSeen','yes');}catch{}}
-    function openWelcome(){rememberWelcome();if(typeof welcomeDialog.showModal==='function'&&!welcomeDialog.open)welcomeDialog.showModal();else if(typeof welcomeDialog.showModal!=='function')location.hash='request';}
-    quickHelp.addEventListener('click',openWelcome);
-    document.getElementById('closeWelcome').addEventListener('click',()=>welcomeDialog.close());
-    document.getElementById('laterWelcome').addEventListener('click',()=>welcomeDialog.close());
-    welcomeDialog.addEventListener('close',rememberWelcome);
-    welcomeDialog.addEventListener('cancel',rememberWelcome);
-    document.getElementById('popupRequest').addEventListener('click',()=>{welcomeDialog.close();});
-    let welcomeSeen=false;try{welcomeSeen=!!sessionStorage.getItem('meriSukhnaWelcomeSeen');}catch{welcomeSeen=true;}
-    document.querySelectorAll('[data-request]').forEach(el=>el.addEventListener('click',rememberWelcome));
+    if (welcomeDialog && quickHelp) {
+      let welcomeTimer;
+      function rememberWelcome(){clearTimeout(welcomeTimer);try{sessionStorage.setItem('meriSukhnaWelcomeSeen','yes');}catch{}}
+      function openWelcome(){rememberWelcome();if(typeof welcomeDialog.showModal==='function'&&!welcomeDialog.open)welcomeDialog.showModal();else if(typeof welcomeDialog.showModal!=='function')location.hash='request';}
+      quickHelp.addEventListener('click',openWelcome);
+      document.getElementById('closeWelcome')?.addEventListener('click',()=>welcomeDialog.close());
+      document.getElementById('laterWelcome')?.addEventListener('click',()=>welcomeDialog.close());
+      welcomeDialog.addEventListener('close',rememberWelcome);
+      welcomeDialog.addEventListener('cancel',rememberWelcome);
+      document.getElementById('popupRequest')?.addEventListener('click',()=>{welcomeDialog.close();});
+      document.querySelectorAll('[data-request]').forEach(el=>el.addEventListener('click',rememberWelcome));
+    }
 
 // Homepage photographs: random order, five-second cadence, progressive loading.
 (() => {
