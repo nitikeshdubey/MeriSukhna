@@ -3,8 +3,10 @@ body { font-family:Poppins,Arial,sans-serif; background:var(--paper); color:var(
 body:not(.revamp-home) { background:var(--paper)!important; }
 h1,h2,h3 { letter-spacing:normal; }
 
-/* The homepage uses its own navigation. */
-body:not(.revamp-home) .ms-header { top:10px; width:min(1320px,calc(100% - 40px)); margin:10px auto 0; background:#fbf7ef!important; border:0!important; border-radius:22px!important; box-shadow:0 8px 28px #0c27431a; }
+/* Use the same clean navigation surface on every page. */
+body .ms-header,body .ms-nav { background:#fff!important; }
+body.revamp-home .ms-header { border:0!important; }
+body:not(.revamp-home) .ms-header { top:10px; width:min(1320px,calc(100% - 40px)); margin:10px auto 0; border:0!important; border-radius:22px!important; box-shadow:0 8px 28px #0c27431a; }
 body:not(.revamp-home) .ms-nav { max-width:1320px!important; min-height:76px!important; padding:10px 24px!important; gap:24px; }
 body:not(.revamp-home) .ms-cta { background:var(--navy)!important; color:#fff!important; border:0; border-radius:14px!important; }
 body:not(.revamp-home) .ms-button.gold,body:not(.revamp-home) .btn-primary { background:var(--blue)!important; color:#fff!important; border:0; border-radius:14px!important; }
@@ -52,6 +54,7 @@ body:not(.revamp-home) .error-page .btn-light { background:var(--blue); }
 
 /* Shared footer and invitation, which the older stylesheet hid. */
 body .ms-footer { background:#081e34!important; color:#d2e3ef!important; border:0!important; border-radius:0!important; padding:64px 24px 30px!important; }
+body.revamp-home .ms-footer { margin-top:64px!important; }
 body .ms-footer-inner { width:min(1200px,100%); max-width:none; padding:0; margin:auto; }
 body .ms-footer .footer-invitation { display:grid!important; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:32px; margin:0 0 52px; padding:0 0 48px; border:0; }
 body .ms-footer .footer-invitation h2 { color:#fff; font-size:clamp(2rem,3.4vw,3.25rem); line-height:1.15; }
@@ -70,6 +73,7 @@ body .ms-footer small { display:block; margin-top:48px; font-size:13px; }
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #ffbb4c; outline-offset:3px; }
 
 @media(max-width:760px) {
+  body.revamp-home .ms-footer { margin-top:40px!important; }
   body:not(.revamp-home) .ms-header { top:8px; width:calc(100% - 24px); margin-top:8px; border-radius:18px!important; }
   body:not(.revamp-home) .ms-nav { min-height:64px!important; padding:8px 14px!important; }
   body:not(.revamp-home) .ms-main,body:not(.revamp-home) .ardaas-form,body:not(.revamp-home) .home-service,body:not(.revamp-home) .journal-hub,body:not(.revamp-home) .journal-article { width:calc(100% - 32px); }
