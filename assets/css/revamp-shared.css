@@ -46,15 +46,31 @@ body:not(.revamp-home) .journal-card { overflow:hidden; }
 body:not(.revamp-home) .journal-card-copy { padding:24px; }
 body:not(.revamp-home) .journal-article { padding-bottom:90px; }
 body:not(.revamp-home) .journal-article section { scroll-margin-top:120px; }
+body:not(.revamp-home) .journal-after-photo { max-width:830px; margin:0 0 38px; font-size:clamp(1rem,1.6vw,1.18rem); line-height:1.8; }
+body:not(.revamp-home) .journal-article .journal-photo { margin-bottom:24px; }
 body:not(.revamp-home) .ms-guide .ms-button,body:not(.revamp-home) .home-service .ms-button,body:not(.revamp-home) .journal-hub .btn { background:var(--blue)!important; color:#fff!important; border:0!important; border-radius:14px!important; }
 body:not(.revamp-home) #authPanel form > .ms-button + .ms-button { margin-left:12px; }
 body:not(.revamp-home) #authPanel .ms-toolbar { margin-top:16px; gap:10px; }
 body:not(.revamp-home) .error-page .btn { display:inline-flex; align-items:center; justify-content:center; margin:8px 5px; padding:14px 20px; border-radius:14px; background:var(--navy); color:#fff; text-decoration:none; font-size:16px; }
 body:not(.revamp-home) .error-page .btn-light { background:var(--blue); }
+body:not(.revamp-home) .review-empty { grid-column:1/-1; justify-self:center; width:min(680px,100%); margin:32px auto 0; padding:clamp(28px,4vw,52px); text-align:center; }
+body:not(.revamp-home) .review-empty h2 { margin-bottom:14px; }
+body:not(.revamp-home) .review-empty .ms-button { margin-top:22px; background:var(--blue)!important; color:#fff!important; border-radius:14px!important; }
+body:not(.revamp-home) .access-page > h1,body:not(.revamp-home) .access-page > .ms-intro { text-align:center; margin-left:auto; margin-right:auto; }
+body:not(.revamp-home) .access-page #authPanel > .ms-panel { margin-left:auto; margin-right:auto; }
+body:not(.revamp-home) .access-page #authPanel form { text-align:left; }
+body:not(.revamp-home) .access-page #authPanel .ms-button.secondary { min-height:44px; background:transparent!important; color:var(--navy)!important; border:0!important; border-radius:0!important; box-shadow:none!important; padding:10px 8px; font-size:14px; }
+body:not(.revamp-home) .access-page #authPanel form > .ms-button:not(.secondary) { background:var(--blue)!important; color:#fff!important; border-radius:14px!important; }
+body:not(.revamp-home) .home-service .section-intro { align-items:center; gap:32px; margin-bottom:32px; }
+body:not(.revamp-home) .home-service .section-intro h1 { max-width:650px; font-size:clamp(2.4rem,3.8vw,3.2rem); }
+body:not(.revamp-home) .home-service .section-intro p { max-width:390px; }
+body:not(.revamp-home) .home-service .home-paath-story { gap:clamp(24px,4vw,56px); align-items:center; }
+body:not(.revamp-home) .home-service .home-paath-story > img { width:100%; aspect-ratio:4/3; height:auto; object-fit:cover; border-radius:22px; }
 
 /* Shared footer and invitation, which the older stylesheet hid. */
 body .ms-footer { background:#081e34!important; color:#d2e3ef!important; border:0!important; border-radius:0!important; padding:64px 24px 30px!important; }
 body.revamp-home .ms-footer { margin-top:64px!important; }
+body.revamp-home .ms-footer .footer-invitation { display:none!important; }
 body .ms-footer-inner { width:min(1200px,100%); max-width:none; padding:0; margin:auto; }
 body .ms-footer .footer-invitation { display:grid!important; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:32px; margin:0 0 52px; padding:0 0 48px; border:0; }
 body .ms-footer .footer-invitation h2 { color:#fff; font-size:clamp(2rem,3.4vw,3.25rem); line-height:1.15; }
@@ -78,6 +94,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 @media(max-width:760px) {
   body.revamp-home .ms-footer { margin-top:40px!important; }
+  body:not(.revamp-home) .ardaas-grid { display:flex; flex-direction:column; }
+  body:not(.revamp-home) .ardaas-grid > form { order:0; width:100%; }
+  body:not(.revamp-home) .ardaas-grid > .ardaas-summary { order:1; width:100%; margin-top:8px; }
+  body:not(.revamp-home) .journal-hub .journal-intro { padding-top:40px!important; padding-bottom:28px!important; }
+  body:not(.revamp-home) .journal-hub .journal-feature img { height:220px; aspect-ratio:auto; object-fit:cover; }
+  body:not(.revamp-home) .journal-article .journal-heading h1 { font-size:clamp(2rem,8vw,2.7rem)!important; line-height:1.15; }
+  body:not(.revamp-home) .journal-article .journal-heading { padding-bottom:20px; }
+  body:not(.revamp-home) .journal-article .journal-photo img { max-height:270px; aspect-ratio:16/10; object-fit:cover; }
+  body:not(.revamp-home) .home-service .section-intro { display:block; margin-bottom:26px; }
+  body:not(.revamp-home) .home-service .section-intro p { max-width:650px; margin-top:18px; }
   body:not(.revamp-home) .ms-header { top:8px; width:calc(100% - 24px); margin-top:8px; border-radius:18px!important; }
   body:not(.revamp-home) .ms-nav { min-height:64px!important; padding:8px 14px!important; }
   body:not(.revamp-home) .ms-main,body:not(.revamp-home) .ardaas-form,body:not(.revamp-home) .home-service,body:not(.revamp-home) .journal-hub,body:not(.revamp-home) .journal-article { width:calc(100% - 32px); }
