@@ -4,9 +4,10 @@ body:not(.revamp-home) { background:var(--paper)!important; }
 h1,h2,h3 { letter-spacing:normal; }
 
 /* The homepage uses its own navigation. */
-body:not(.revamp-home) .ms-header { top:10px; width:min(1320px,calc(100% - 40px)); margin:10px auto 0; background:#fff!important; border:0!important; border-radius:22px!important; box-shadow:0 8px 28px #0c27431a; }
+body:not(.revamp-home) .ms-header { top:10px; width:min(1320px,calc(100% - 40px)); margin:10px auto 0; background:#fbf7ef!important; border:0!important; border-radius:22px!important; box-shadow:0 8px 28px #0c27431a; }
 body:not(.revamp-home) .ms-nav { max-width:1320px!important; min-height:76px!important; padding:10px 24px!important; gap:24px; }
-body:not(.revamp-home) .ms-cta,body:not(.revamp-home) .ms-button.gold,body:not(.revamp-home) .btn-primary { background:var(--blue)!important; color:#fff!important; border:0; border-radius:14px!important; }
+body:not(.revamp-home) .ms-cta { background:var(--navy)!important; color:#fff!important; border:0; border-radius:14px!important; }
+body:not(.revamp-home) .ms-button.gold,body:not(.revamp-home) .btn-primary { background:var(--blue)!important; color:#fff!important; border:0; border-radius:14px!important; }
 body:not(.revamp-home) .ms-links a:hover { color:var(--blue); }
 
 /* Consistent gutters and vertical space across the secondary pages. */
