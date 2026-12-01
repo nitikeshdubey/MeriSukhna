@@ -45,6 +45,10 @@ body:not(.revamp-home) .journal-card-copy { padding:24px; }
 body:not(.revamp-home) .journal-article { padding-bottom:90px; }
 body:not(.revamp-home) .journal-article section { scroll-margin-top:120px; }
 body:not(.revamp-home) .ms-guide .ms-button,body:not(.revamp-home) .home-service .ms-button,body:not(.revamp-home) .journal-hub .btn { background:var(--blue)!important; color:#fff!important; border:0!important; border-radius:14px!important; }
+body:not(.revamp-home) #authPanel form > .ms-button + .ms-button { margin-left:12px; }
+body:not(.revamp-home) #authPanel .ms-toolbar { margin-top:16px; gap:10px; }
+body:not(.revamp-home) .error-page .btn { display:inline-flex; align-items:center; justify-content:center; margin:8px 5px; padding:14px 20px; border-radius:14px; background:var(--navy); color:#fff; text-decoration:none; font-size:16px; }
+body:not(.revamp-home) .error-page .btn-light { background:var(--blue); }
 
 /* Shared footer and invitation, which the older stylesheet hid. */
 body .ms-footer { background:#081e34!important; color:#d2e3ef!important; border:0!important; border-radius:0!important; padding:64px 24px 30px!important; }
